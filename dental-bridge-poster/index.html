@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anterior Dental Bridge — Annotated Case-Study Poster</title>
+<style>
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html, body {
+    width: 100%;
+    min-height: 100vh;
+    background: #0a0a0a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .poster {
+    position: relative;
+    width: min(92vw, 800px);
+    aspect-ratio: 4 / 5;
+    background: #000000;
+    overflow: hidden;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.8);
+  }
+
+  .poster img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .overlay-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+  <main class="poster">
+    <!-- Base poster: untouched top photo + pure black bottom line-art panel -->
+    <img src="bridge-base.png" alt="Anterior dental bridge clinical photograph and vector analysis poster">
+
+    <!-- Precision vector leader lines & typography over the bottom black panel only -->
+    <svg class="overlay-svg" viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Annotated anatomical landmarks for FDI 12, 11, 21, 22">
+      <defs>
+        <style>
+          .leader {
+            fill: none;
+            stroke: #ffffff;
+            stroke-width: 1.05;
+            stroke-opacity: 0.88;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+          }
+          .dot {
+            fill: #ffffff;
+          }
+          .label {
+            fill: #ffffff;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 13.5px;
+            font-weight: 400;
+            letter-spacing: 0.06em;
+          }
+          .label-right {
+            text-anchor: end;
+          }
+          .fdi {
+            fill: #ffffff;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 18px;
+            font-weight: 500;
+            letter-spacing: 0.09em;
+            text-anchor: middle;
+          }
+          .footer-line {
+            stroke: #ffffff;
+            stroke-width: 0.7;
+            stroke-opacity: 0.35;
+          }
+          .footer-text {
+            fill: #d9d9d9;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 12.5px;
+            font-weight: 400;
+            letter-spacing: 0.14em;
+            text-anchor: middle;
+          }
+        </style>
+      </defs>
+
+      <!-- 1. Gingival Zenith Line (Upper Left) -->
+      <polyline class="leader" points="232,854 185,786 42,786"/>
+      <circle class="dot" cx="232" cy="854" r="2.8"/>
+      <text class="label" x="42" y="775">GINGIVAL ZENITH LINE</text>
+
+      <!-- 2. Mesial & Distal Marginal Ridges (Mid Left) -->
+      <polyline class="leader" points="234,948 164,904 42,904"/>
+      <circle class="dot" cx="234" cy="948" r="2.8"/>
+      <text class="label" x="42" y="876">MESIAL &amp; DISTAL</text>
+      <text class="label" x="42" y="893">MARGINAL RIDGES</text>
+
+      <!-- 3. Translucency Zone & Developmental Lobes (Lower Left) -->
+      <polyline class="leader" points="274,1054 198,1012 42,1012"/>
+      <circle class="dot" cx="274" cy="1054" r="2.8"/>
+      <text class="label" x="42" y="984">TRANSLUCENCY ZONE &amp;</text>
+      <text class="label" x="42" y="1001">DEVELOPMENTAL LOBES</text>
+
+      <!-- 4. Incisal Plane & Alignment (Bottom Left) -->
+      <polyline class="leader" points="206,1062 158,1104 42,1104"/>
+      <circle class="dot" cx="206" cy="1062" r="2.8"/>
+      <text class="label" x="42" y="1076">INCISAL PLANE</text>
+      <text class="label" x="42" y="1093">&amp; ALIGNMENT</text>
+
+      <!-- 5. Proportional Symmetry (Top Center-Right) -->
+      <polyline class="leader" points="544,742 664,704 958,704"/>
+      <circle class="dot" cx="544" cy="742" r="2.8"/>
+      <text class="label label-right" x="958" y="693">PROPORTIONAL SYMMETRY</text>
+
+      <!-- 6. Tooth Width / Length Ratio (Upper Right) -->
+      <polyline class="leader" points="830,906 870,836 958,836"/>
+      <circle class="dot" cx="830" cy="906" r="2.8"/>
+      <text class="label label-right" x="958" y="808">TOOTH WIDTH /</text>
+      <text class="label label-right" x="958" y="825">LENGTH RATIO</text>
+
+      <!-- 7. Interproximal Contact Zones & Embrasures (Lower Right) -->
+      <polyline class="leader" points="635,1004 750,1140 958,1140"/>
+      <circle class="dot" cx="635" cy="1004" r="2.8"/>
+      <text class="label label-right" x="958" y="1112">INTERPROXIMAL CONTACT</text>
+      <text class="label label-right" x="958" y="1129">ZONES &amp; EMBRASURES</text>
+
+      <!-- FDI Unit Labels (12 · 11 · 21 · 22) -->
+      <text class="fdi" x="284" y="1166">12</text>
+      <text class="fdi" x="394" y="1166">11</text>
+      <text class="fdi" x="546" y="1166">21</text>
+      <text class="fdi" x="712" y="1166">22</text>
+
+      <!-- Footer -->
+      <line class="footer-line" x1="42" y1="1186" x2="958" y2="1186"/>
+      <text class="footer-text" x="500" y="1214">FDI: 12 · 11 · 21 · 22</text>
+    </svg>
+  </main>
+</body>
+</html>
