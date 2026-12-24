@@ -1,0 +1,43 @@
+/* Al-Azizi dark premium identity. All brand values live in :root. */
+@font-face{font-family:"Noto Serif Display";font-weight:500;src:url(assets/fonts/noto-serif-display-latin-500-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:400;src:url(assets/fonts/figtree-latin-400-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:500;src:url(assets/fonts/figtree-latin-500-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:600;src:url(assets/fonts/figtree-latin-600-normal.woff2)}
+:root{
+  --navy:#0B1833; --navy-deep:#060D1D; --black:#02040A;
+  --cyan:#00AAE0; --cream:#F5EDDD; --gold:#CDA54E; --text:#E9EDF3;
+  --serif:"Noto Serif Display",serif; --sans:Figtree,sans-serif;
+  --margin:64px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--black)}
+#post{position:relative;width:var(--w);height:var(--h);overflow:hidden;color:var(--text);font-family:var(--sans);
+  background:linear-gradient(180deg,var(--navy) 0%,var(--navy-deep) 55%,var(--black) 100%)}
+.abs{position:absolute}
+
+/* photo + glow share one isolated layer, so the glow blends with the photo only */
+.photo{left:0;width:100%;overflow:hidden;isolation:isolate}
+.photo img{position:absolute;display:block;max-width:none}
+/* "lighten" lifts only pixels darker than the glow: background glows, tooth shade stays true */
+.glow{position:absolute;inset:0;mix-blend-mode:lighten}
+.shade{inset:0}
+
+.brand{display:flex;align-items:center;gap:22px}
+.brand .mark{height:112px;width:auto;display:block}
+.brand .placeholder{width:112px;height:112px;border:2px dashed #fff;border-radius:6px;background:#7A1F3D;color:#fff;
+  font:600 17px/1.25 var(--sans);display:flex;align-items:center;justify-content:center;text-align:center}
+.brand .name{font-weight:500;font-size:34px;letter-spacing:.28em;color:var(--cream);line-height:1}
+.brand .lab{font-weight:500;font-size:20px;letter-spacing:.2em;color:var(--gold);line-height:1;margin-top:13px}
+.wave{display:block;margin-top:16px}
+
+.headline{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.005em;white-space:nowrap}
+.headline .l1{display:block;width:max-content;color:var(--cream)}
+.headline .l2{display:block;width:max-content;color:var(--gold)}
+.divider{width:96px;height:4px;border-radius:2px;background:var(--cyan)}
+.sub{font-size:36px;line-height:1.3;font-weight:400}
+
+.footer{display:flex;align-items:center;gap:44px;font-weight:500;font-size:30px;line-height:1;white-space:nowrap}
+.item{display:flex;align-items:center;gap:14px}
+.item svg{display:block;width:34px;height:34px}
+.cta-line{font-weight:500;line-height:1.2}
+.cta-number{font-weight:600;color:#fff;line-height:1;display:flex;align-items:center;gap:20px;white-space:nowrap}

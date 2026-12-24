@@ -1,0 +1,6 @@
+{
+  "template": "carousel-cover",
+  "photo": { "file": "assets/photos/finished-bridge.jpg", "x": 0.52, "y": 0.5 },
+  "glow": { "x": 0.5, "y": 0.57, "w": 0.55, "h": 0.42 },
+  "headline": ["The fit", "shows first."]
+}

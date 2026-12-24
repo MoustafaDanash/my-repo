@@ -1,0 +1,6 @@
+{
+  "name": "al-azizi-brand-templates",
+  "private": true,
+  "scripts": { "previews": "node render.js posts/*.json" },
+  "dependencies": { "playwright": "^1.40.0" }
+}
